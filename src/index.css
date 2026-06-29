@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* 
+    Palet Warna Kustom (Diambil dari referensi gambar Anda)
+    1D3557 (Navy / Dark Blue) -> brand-800
+    457B9D (Medium Blue) -> brand-500
+    A8DADC (Light Aqua) -> brand-300
+    F1FAEE (Off-white / Mint) -> brand-50
+  */
+  --color-brand-50: #F1FAEE;
+  --color-brand-100: #E1EFE0;
+  --color-brand-200: #C3DFE1;
+  --color-brand-300: #A8DADC;
+  --color-brand-400: #76ABBD;
+  --color-brand-500: #457B9D;
+  --color-brand-600: #37627D;
+  --color-brand-700: #2A495E;
+  --color-brand-800: #1D3557;
+  --color-brand-900: #112034;
+}
+
+body {
+  background-color: var(--color-brand-50);
+  color: var(--color-brand-800);
+}
