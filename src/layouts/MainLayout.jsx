@@ -6,10 +6,10 @@ import Footer from '../components/Footer';
 export default function MainLayout() {
   return (
     <div className="min-h-screen flex flex-col font-sans bg-gray-50">
-      <Navbar />
+      {/* <Navbar /> */}
 
       {/* Main Content (Outlet for react-router) */}
-      <main className="flex-grow w-full max-w-6xl mx-auto px-4 pt-6 pb-12">
+      <main className="flex-grow w-full">
         <Outlet />
       </main>
 

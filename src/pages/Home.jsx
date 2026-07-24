@@ -5,10 +5,12 @@ import ProgramSection from '../sections/home/ProgramSection';
 
 export default function Home() {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col w-full">
       <HeroSection />
-      <AboutSection />
-      <ProgramSection />
+      <div className="max-w-6xl mx-auto px-4 w-full">
+        <AboutSection />
+        <ProgramSection />
+      </div>
     </div>
   );
 }

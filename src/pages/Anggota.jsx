@@ -4,7 +4,7 @@ import AnggotaGrid from '../sections/anggota/AnggotaGrid';
 
 export default function Anggota() {
   return (
-    <div className="py-6">
+    <div className="max-w-6xl mx-auto px-4 py-24">
       <PageHeader 
         title="Profil Anggota" 
         description="Mengenal lebih dekat tim KKN 40 Uniku yang penuh semangat." 

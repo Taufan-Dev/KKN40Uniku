@@ -6,7 +6,7 @@ export default function Navbar() {
   const isActive = (path) => location.pathname === path;
 
   return (
-    <header className="bg-white shadow-sm sticky top-0 z-50">
+    <header className="fixed w-full top-0 z-50 bg-white/70 backdrop-blur-xl shadow-sm border-b border-brand-100/50 transition-all duration-300">
       <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="text-2xl font-bold text-brand-700 tracking-tight">
           KKN 40 <span className="text-gray-800">Uniku</span>
